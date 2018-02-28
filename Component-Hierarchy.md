@@ -5,7 +5,7 @@ App
   - LinkstoProfile
   - DropDownNotifications
 + FriendsSideBar
-  - ContactPages
+- ContactPages
   - ContactList
     + ClicktoOpenChat
     + SearchFriends
