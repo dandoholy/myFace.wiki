@@ -15,6 +15,7 @@ Profile
 
 Posts
   + id
+  + author_id
   + title
   + body
 
