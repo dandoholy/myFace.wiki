@@ -21,7 +21,8 @@ Posts
 Comments
   + id
   + author_id
-  + parent_id (post or comment)
+  + parent_id (comment)
+  + post_id
   + body
 
 Friends (JOIN)
