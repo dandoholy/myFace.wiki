@@ -18,6 +18,7 @@ Posts
   + author_id
   + title
   + body
+  + liked_by_curr_user
 
 Comments
   + id
@@ -25,6 +26,7 @@ Comments
   + parent_id (comment)
   + post_id
   + body
+  + liked_by_curr_user
 
 Friends (JOIN)
   + user_id
