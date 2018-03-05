@@ -36,6 +36,7 @@
         - body: 'It's the land of the free and the home of the brave.',
         - liked_by_ids: [1, 2],
         - liked_by_curr_user: true
+        - privacy: friends only
       + },
       + 2: {
         - id: 2,
@@ -45,6 +46,7 @@
         - body: 'I have no job and I have no money and I have no freedom.',
         - liked_by_ids: [2],
         - liked_by_curr_user: false
+        - privacy: public
       + },
     - },
     - comments: {
