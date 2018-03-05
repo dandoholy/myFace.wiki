@@ -20,7 +20,9 @@ Front-end Routes
   + '/u/:user_id' - profile
     - limited info when not-friended (privacy settings?)
   + '/u/:user_id/edit' - edit profile
+-----
   + '/p/new' - new post
   + '/p/:post_id/edit' - edit post
   + '/p/:post_id/c/new' - new comment  (perhaps nested under p/:post_id?)
   + '/p/:post_id/c/edit' - edit comment (perhaps nested under p/:post_id?)
+-----
