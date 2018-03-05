@@ -4,9 +4,9 @@ Welcome to the myFace wiki!
 
 [myFace Heroku]()
 
-+ [MVP List][mvp-list](https://github.com/dandoholy/facebook_clone/wiki/MVP-List)
-+ [Schema][schema](https://github.com/dandoholy/facebook_clone/wiki/Database-Schema)
-+ [Routes][routes](https://github.com/dandoholy/facebook_clone/wiki/Routes)
-+ [Sample State][sample-state](https://github.com/dandoholy/facebook_clone/wiki/Sample-State)
-+ [Component Hierarchy][component-hierarchy](https://github.com/dandoholy/facebook_clone/wiki/Component-Hierarchy)
-+ [Wireframes][wireframes](https://github.com/dandoholy/facebook_clone/wiki/Wireframes)
++ [MVP List](https://github.com/dandoholy/facebook_clone/wiki/MVP-List)
++ [Schema](https://github.com/dandoholy/facebook_clone/wiki/Database-Schema)
++ [Routes](https://github.com/dandoholy/facebook_clone/wiki/Routes)
++ [Sample State](https://github.com/dandoholy/facebook_clone/wiki/Sample-State)
++ [Component Hierarchy](https://github.com/dandoholy/facebook_clone/wiki/Component-Hierarchy)
++ [Wireframes](https://github.com/dandoholy/facebook_clone/wiki/Wireframes)
