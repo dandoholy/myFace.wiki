@@ -33,6 +33,12 @@ Friends (JOIN)
   + requester_id | integer | not null, foreign key
   + requested_id| integer | not null, foreign key
 
+Likes (JOIN)
+  + id | integer | not null, primary key
+  + user_id | integer | not null, foreign key
+  + liked_id | integer | not null, foreign key
+  + liked_type (post vs. comment) | string | not null
+
 ~~Feed (JOIN)~~
   + ~~profile_id~~
   + ~~post_id~~
@@ -45,8 +51,3 @@ Friends (JOIN)
   + ~~comment_id~~
   + ~~user_id~~
 
-Likes (JOIN)
-  + id | integer | not null, primary key
-  + user_id | integer | not null, foreign key
-  + liked_id | integer | not null, foreign key
-  + liked_type (post vs. comment) | string | not null
