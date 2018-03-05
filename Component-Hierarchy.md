@@ -7,6 +7,14 @@
        - Profile (/u/:user_id)
     + Friends Side Bar
 
+Session
++ SessionForm, LoginFormContainer
+  - Route: / while logged out
+  - state: errors.login
++ SessionForm, CreateUserFormContainer
+  - Route: / while logged out
+  - state: errors.signup
+
 App (always shown)
 + HeaderNavBar
   - SearchBar
@@ -32,6 +40,12 @@ FeedPage
    - Ads
 + MainSection
   - Feed
+    + PostIndexContainer & PostIndex
+      - Route: /#/
+      - state: posts, users
+      - PostItem
+        + CommentFormContainer, CommentForm, CommentIndexContainer, CommentIndex, CommentItem
+          - state: comments, users, ui
     + Comments
     + CommentForm
     + ReactionIcons
@@ -42,7 +56,11 @@ ProfilePage
   - ButtonLinks
   - ProfilePic
 + MainPage
-  - PostForm
+  - Route: /#/u/:user_id
+  - PostFormContainer, PostForm
+    + state: ui
+  - PostIndexContainer (wall posts), PostIndex, PostItem
+    + state: posts[:id], users
     + TabstoSelect
     + CommentList
     + CommentForm
