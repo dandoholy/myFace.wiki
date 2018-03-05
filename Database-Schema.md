@@ -19,7 +19,7 @@ Posts
   + title
   + body
   + ~~liked_by_curr_user~~
-  + privacy (public, friends only, private)
+  + privacy (1: public, 2: friends only, 3: private)
 
 Comments
   + id
