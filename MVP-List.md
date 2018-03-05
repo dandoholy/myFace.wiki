@@ -14,4 +14,4 @@ myFace, a FaceBook clone, is a social media application that allows people to st
 9. Likes (BONUS)
   + users can like posts, comments, photos
   + liked-count on hover displays a list of users who liked
-10. Production readme
+10. Production readme (.5 days)
