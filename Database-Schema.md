@@ -1,37 +1,37 @@
 //DB Schema
 
 Users
-  + id
-  + username
-  + email
-  + password
-  + session_token
+  + id | integer | not null, primary key
+  + username | string | not null, indexed, unique
+  + email | string | not null, indexed, unique
+  + password | string | not null
+  + session_token | string | not null, unique
 
 Profile
-  + id
-  + user_id
-  + pic
-  + url
+  + id | integer | not null, primary key
+  + user_id | integer | not null, indexed, foreign key
+  + pic | string | not null
+  + url | string | not null
 
 Posts
-  + id
-  + author_id
-  + title
-  + body
+  + id | integer | not null, primary key
+  + author_id | integer | not null, indexed, foreign key
+  + ~~title~~
+  + body | text | not null
   + ~~liked_by_curr_user~~
-  + privacy (1: public, 2: friends only, 3: private)
+  + privacy (1: public, 2: friends only, 3: private) | integer | default: 1
 
 Comments
-  + id
-  + author_id
-  + parent_id (comment)
-  + post_id
-  + body
+  + id | integer | not null
+  + author_id | integer | not null, indexed, foreign key
+  + parent_id (comment) | integer, foreign key
+  + post_id | integer | not null, indexed, foreign key
+  + body | text | not null
   + ~~liked_by_curr_user~~
 
 Friends (JOIN)
-  + requester_id
-  + requested_id
+  + requester_id | integer | not null, foreign key
+  + requested_id| integer | not null, foreign key
 
 ~~Feed (JOIN)~~
   + ~~profile_id~~
@@ -46,6 +46,7 @@ Friends (JOIN)
   + ~~user_id~~
 
 Likes (JOIN)
-  + user_id
-  + liked_id
-  + liked_type (post vs. comment)
+  + id | integer | not null, primary key
+  + user_id | integer | not null, foreign key
+  + liked_id | integer | not null, foreign key
+  + liked_type (post vs. comment) | string | not null
