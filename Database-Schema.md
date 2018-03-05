@@ -19,6 +19,7 @@ Posts
   + title
   + body
   + ~~liked_by_curr_user~~
+  + public (public, friends only, private)
 
 Comments
   + id
