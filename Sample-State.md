@@ -6,15 +6,11 @@
         - id: 1,
         - username: test
         - email: test@test.com
-        - password_digest: XAYASMQWEQ
-        - session_token: XNAMO9123SD
       + },
       + 2: {
         - id: 2,
         - username: test1
         - email: test1@test.com
-        - password_digest: XAYASMQWEQ
-        - session_token: XNAMO91242S
       + }
     - },
     - profiles: {
@@ -35,7 +31,8 @@
       + 1: {
         - id: 1,
         - author_id: 1,
-        - title: 'Why America is Great',
+        - location_id: New York (lat/long)
+        - created_at: 12:43 EST
         - body: 'It's the land of the free and the home of the brave.',
         - liked_by_ids: [1, 2],
         - liked_by_curr_user: true
@@ -43,7 +40,8 @@
       + 2: {
         - id: 2,
         - author_id: 2,
-        - title: 'Why America is Terrible',
+        - location_id: New Jersey (lat/long)
+        - created_at: 12:43 EST
         - body: 'I have no job and I have no money and I have no freedom.',
         - liked_by_ids: [2],
         - liked_by_curr_user: false
