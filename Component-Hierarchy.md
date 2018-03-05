@@ -1,14 +1,21 @@
 //Component Hierarchy
-App
++ Root
+  - App
+
+App (always shown)
 + HeaderNavBar
   - SearchBar
   - LinkstoProfile
+  - LinktoFeed
   - DropDownNotifications
+  - LogOutButton
 + FriendsSideBar
   - ContactPages
   - ContactList
     + ClicktoOpenChat
     + SearchFriends
+
+FeedPage
 + GroupsSideBar
    - NewsBox
    - GroupsBox
