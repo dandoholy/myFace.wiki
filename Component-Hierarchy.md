@@ -1,14 +1,23 @@
 //Component Hierarchy
 + Root
   - App
+    + HeaderNavBar
+    + Main Content
+       - Feed (/) **OR**
+       - Profile (/u/:user_id)
+    + Friends Side Bar
 
 App (always shown)
 + HeaderNavBar
   - SearchBar
+    + UserSearchIndexContainer & UserSearchIndex
+      - UserSearchItem
+    + state: ui
   - LinkstoProfile
   - LinktoFeed
   - DropDownNotifications
   - LogOutButton
+     + state: session
 + FriendsSideBar
   - ContactPages
   - ContactList
