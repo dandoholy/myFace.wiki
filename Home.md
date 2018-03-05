@@ -1,8 +1,8 @@
-Welcome to the facebook_clone wiki!
+Welcome to the myFace wiki!
 
-#Facebook Proposal
+#myFace Proposal
 
-[Facebook Heroku]()
+[myFace Heroku]()
 
 + [MVP List][mvp-list](https://github.com/dandoholy/facebook_clone/wiki/MVP-List)
 + [Schema][schema](https://github.com/dandoholy/facebook_clone/wiki/Database-Schema)
